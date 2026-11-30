@@ -1,9 +1,12 @@
 # finetune
 
+One LoRA fine-tuning notebook for the Udgam Labs models in the transformers format.
+
+[udgamlabs.com](https://udgamlabs.com) · [Hugging Face](https://huggingface.co/udgamlabs) · [Open in Colab](https://colab.research.google.com/github/udgamlabs/finetune/blob/main/finetune_lora.ipynb)
+
 [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/udgamlabs/finetune/blob/main/finetune_lora.ipynb)
 
-One LoRA fine-tuning notebook for the Udgam Labs models in the transformers format:
-[Udgam-384M-Chat](https://huggingface.co/udgamlabs/Udgam-384M-Chat), [Laghu](https://huggingface.co/udgamlabs/Laghu),
+It works with [Udgam-384M-Chat](https://huggingface.co/udgamlabs/Udgam-384M-Chat), [Laghu](https://huggingface.co/udgamlabs/Laghu),
 [Laghu-Base](https://huggingface.co/udgamlabs/Laghu-Base), [Gargi](https://huggingface.co/udgamlabs/Gargi),
 [Vemana-Base](https://huggingface.co/udgamlabs/Vemana-Base) and [Lilavati](https://huggingface.co/udgamlabs/Lilavati).
 They are small (150M-400M parameters), so it runs on a free Colab GPU, an Apple Silicon Mac or a laptop CPU in minutes.
@@ -38,4 +41,10 @@ Apache-2.0 for this notebook. Each model keeps its own licence; see its card.
 
 ---
 
-**About Udgam Labs.** Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Udgam (उद्गम) is Sanskrit for origin. [udgamlabs.com](https://udgamlabs.com)
+## About Udgam Labs
+
+Udgam Labs is an independent AI research lab. We work from first principles: before we build, we understand why things work, whether we are training a model, fine-tuning one or applying AI to a new problem. Today we build free, open and useful AI models, and we publish them with honest numbers and a plain account of where each one falls short. Udgam (उद्गम) is Sanskrit for origin.
+
+[udgamlabs.com](https://udgamlabs.com)
+
+Udgam Labs · AI research from first principles
